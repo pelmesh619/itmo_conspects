@@ -203,7 +203,7 @@ function showSnowCanvas() {
             y: randomY ? Math.random() * height : -10 - Math.random() * 30,
             radius: 1 + Math.random() * 2.5,
             speed: 0.2 + Math.random() * 0.2,
-            drift: (Math.random() - 0.5) * 0.5,
+            drift: (Math.random() - 0.3) * 0.3,
             phase: Math.random() * Math.PI * 2,
             sway: 0.01 + Math.random() * 0.02
         };
