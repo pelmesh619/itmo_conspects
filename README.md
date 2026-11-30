@@ -43,7 +43,7 @@
         * [Лекция №7](https://pelmesh619.github.io/itmo_conspects/funcprog/funcprog-holopov/funcprog-holopov_2026_10_15.html)
         * [Лекция №9](https://pelmesh619.github.io/itmo_conspects/funcprog/funcprog-holopov/funcprog-holopov_2026_10_29.html)
         * [Лекция №11](https://pelmesh619.github.io/itmo_conspects/funcprog/funcprog-holopov/funcprog-holopov_2026_11_12.html)
-        * Лекция №13 - в разработке
+        * [Лекция №13](https://pelmesh619.github.io/itmo_conspects/funcprog/funcprog-holopov/funcprog-holopov_2026_11_26.html)
 
 * Разработка нагруженных систем (лектор Суховицкий А. А.)
 
@@ -97,6 +97,7 @@
     * Лекция №8 - перенесена
     * [Лекция №10](https://pelmesh619.github.io/itmo_conspects/admwindows/admwindows_2026_11_02.html)
     * Лекция №12 - в разработке
+    * Лекция №14 - в разработке
 
 * Анализ данных и информационных поиск (лектор Хлопотов М. В.)
 
