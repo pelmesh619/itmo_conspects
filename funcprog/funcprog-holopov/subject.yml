@@ -73,9 +73,12 @@ notes:
   - number: 7
     week: 13
     date: 2026-11-26
-    title: \-
+    title: Do-нотация, монады `Reader`, `Writer` и `IO`
     format: live-online
-    status: planned
+    status: done
+
+    notes: funcprog/funcprog-holopov/funcprog-holopov_2026_11_26.html
+    source_notes: funcprog/funcprog-holopov/funcprog-holopov_2026_11_26.md
 
   - number: 8
     week: 15
