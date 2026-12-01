@@ -46,6 +46,16 @@
   }
 }
 
+.hide-on-mobile {
+  display: inline;
+}
+
+@media (max-width: 600px) {
+  .hide-on-mobile {
+    display: none;
+  }
+}
+
 .theme-switch-shortcut-hint {
   display: inline;
   @media (max-width: 600px) {

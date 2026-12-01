@@ -275,7 +275,9 @@ function showSnowCanvas() {
             : 'Включить анимацию снежинок';
         button.setAttribute('aria-label', label);
         button.setAttribute('title', label);
-        button.innerText = on ? '❄️ Отключить анимацию' : '❄️ Включить анимацию';
+        button.innerHTML = on
+            ? '❄️<span class="hide-on-mobile"> Отключить анимацию</span>'
+            : '❄️<span class="hide-on-mobile"> Включить анимацию</span>';
     }
 
     document.setSnowflakesAnimation = setRunning;
