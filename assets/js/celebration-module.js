@@ -290,7 +290,8 @@ function showSnowCanvas() {
     watchTheme();
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    setRunning(!reduceMotion);
+    setRunning(!reduceMotion && localStorage.getItem('snowflakes-animation') === null
+        || localStorage.getItem('snowflakes-animation') !== null && localStorage.getItem('snowflakes-animation') === "true");
 }
 
 document.addEventListener('DOMContentLoaded', reloadCelebration);
