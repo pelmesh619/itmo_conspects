@@ -13,11 +13,11 @@ itmo_conspects использует GitHub Pages и GitLab CI для разве�
 Для локального развертывания потребуется:
 
 1. Git, Make, GCC
-2. Ruby версии 2.7.0 или выше
+2. Ruby версии 3.3 или 3.4
 
     * Для Windows:
 
-        * Для установки Ruby можно воспользоваться RubyInstaller - <https://rubyinstaller.org/downloads/>. На странице нужно выбрать версию с Devkit. При выборе установки можно выбрать галочкой установку MSYS2, если его нет. При установке MSYS2 через RubyInstaller отдельно MSYS2 устанавливать не нужно и следующий пункт можно пропустить
+        * Для установки Ruby можно воспользоваться RubyInstaller - <https://rubyinstaller.org/downloads/>. На странице нужно выбрать версию с Devkit, например, Ruby+Devkit 3.4.13-1. При выборе установки можно выбрать галочкой установку MSYS2, если его нет. При установке MSYS2 через RubyInstaller отдельно MSYS2 устанавливать не нужно и следующий пункт можно пропустить
         * Для установки Make и GCC можно воспользоваться дистрибутивом MSYS2 - <https://www.msys2.org/>
         * Для установки Git можно воспользоваться установщиком - <https://git-scm.com/install/windows>
 
@@ -39,7 +39,8 @@ itmo_conspects использует GitHub Pages и GitLab CI для разве�
         *   Для дистрибутивов, основанных на Arch Linux:
 
             ```bash
-            sudo pacman -Syu --needed ruby base-devel
+            sudo pacman -Syu --needed ruby
+            yay -S ruby3.4
             ```
 
         Далее нужно настроить `PATH`, чтобы пакеты Ruby устанавливались в домашнюю директорию без `sudo`:
@@ -53,13 +54,13 @@ itmo_conspects использует GitHub Pages и GitLab CI для разве�
     *   В macOS можно воспользоваться пакетным менеджером [Homebrew](https://brew.sh/):
 
         ```bash
-        brew install ruby
+        brew install ruby@3.4
         ```
 
-        Далее нужно настроить `PATH`. Здесь `<версия>` - это версия установленного Ruby (например, 3.4.0):
+        Далее нужно настроить `PATH`:
 
         ```bash
-        echo 'export PATH="/opt/homebrew/opt/ruby/bin:/opt/homebrew/lib/ruby/gems/<версия>/bin:$PATH"' >> ~/.zshrc
+        echo 'export PATH="/opt/homebrew/opt/ruby@3.4/bin:/opt/homebrew/lib/ruby/gems/3.4.0/bin:$PATH"' >> ~/.zshrc
         source ~/.zshrc
         ```
 
