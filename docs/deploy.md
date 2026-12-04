@@ -21,7 +21,7 @@ itmo_conspects использует GitHub Pages и GitLab CI для разве�
         * Для установки Make и GCC можно воспользоваться дистрибутивом MSYS2 - <https://www.msys2.org/>
         * Для установки Git можно воспользоваться установщиком - <https://git-scm.com/install/windows>
 
-    * Для Linux:
+    *   Для Linux:
 
         *   Для дистрибутивов Ubuntu и Debian:
 
@@ -65,7 +65,7 @@ itmo_conspects использует GitHub Pages и GitLab CI для разве�
 
         Для систем на Intel нужно заменить `/opt/homebrew` на `/usr/local`
 
-3. Пакеты Bundler и Jekyll:
+3.  Пакеты Bundler и Jekyll:
 
     ```bash
     gem install jekyll bundler
