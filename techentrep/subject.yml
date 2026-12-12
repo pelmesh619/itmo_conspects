@@ -1,0 +1,81 @@
+code: techentrep
+title: Введение в технологическое предпринимательство
+semester: 7
+year: 2026
+module: entrepreneurial_culture
+lecturer: Волхонцев А. А.
+description: Курс посвящен изучению основ предпринимательской культуры и процессов, лежащих в основе создания и развития инновационных бизнес-проектов, а также получению навыков анализа рынка и проектирования бизнес-моделей
+
+notes_format: md
+
+notes:
+  - number: 1
+    week: 1
+    date: 2026-09-05
+    title: Основы рыночной экономики
+    format: live-online
+    status: done
+
+    notes: techentrep/techentrep_2026_09_05.html
+    source_notes: techentrep/techentrep_2026_09_05.md
+
+  - number: 2
+    week: 3
+    date: 2026-09-19
+    title: Создание потребительской ценности
+    format: live-online
+    status: done
+
+    notes: techentrep/techentrep_2026_09_19.html
+    source_notes: techentrep/techentrep_2026_09_19.md
+
+  - number: 3
+    week: 5
+    date: 2026-10-03
+    title: Основы бизнес-моделирования
+    format: live-online
+    status: done
+
+    notes: techentrep/techentrep_2026_10_03.html
+    source_notes: techentrep/techentrep_2026_10_03.md
+
+  - number: 4
+    week: 7
+    date: 2026-10-17
+    title: Маркетинг
+    format: live-online
+    status: done
+
+    notes: techentrep/techentrep_2026_10_17.html
+    source_notes: techentrep/techentrep_2026_10_17.md
+
+  - number: 5
+    week: 9
+    date: 2026-10-31
+    title: Сектора инновационной экономики. Рынки ИКТ, ИИ и робототехники
+    format: live-online
+    status: done
+
+    notes: techentrep/techentrep_2026_10_31.html
+    source_notes: techentrep/techentrep_2026_10_31.md
+
+  - number: 6
+    week: 11
+    date: 2026-11-14
+    title: Сектора инновационной экономики. Рынки робототехники, FoodTech, креативных индустрий и Life Science
+    format: live-online
+    status: planned
+
+  - number: 7
+    week: 13
+    date: 2026-11-28
+    title: Финансы и unit-экономика (часть 1)
+    format: live-online
+    status: planned
+
+  - number: 8
+    week: 15
+    date: 2026-12-12
+    title: Финансы и unit-экономика (часть 2)
+    format: live-online
+    status: planned
