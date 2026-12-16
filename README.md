@@ -106,7 +106,7 @@
     * [Лекция №14](https://pelmesh619.github.io/itmo_conspects/admwindows/admwindows_2026_11_26.html)
     * Лекция №16 - в разработке
 
-* Анализ данных и информационных поиск (лектор Хлопотов М. В.)
+* Анализ данных и информационный поиск (лектор Хлопотов М. В.)
 
     [**Весь курс**](https://pelmesh619.github.io/itmo_conspects/dataanalysis/dataanalysis_superconspect.html)
 
