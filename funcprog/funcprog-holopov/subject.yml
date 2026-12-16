@@ -83,6 +83,9 @@ notes:
   - number: 8
     week: 15
     date: 2026-12-10
-    title: \-
+    title: Классы типов `Alternative`, `MonadFail` и `MonadError`
     format: live-online
-    status: planned
+    status: done
+
+    notes: funcprog/funcprog-holopov/funcprog-holopov_2026_12_10.html
+    source_notes: funcprog/funcprog-holopov/funcprog-holopov_2026_12_10.md
