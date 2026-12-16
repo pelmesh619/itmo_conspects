@@ -93,3 +93,13 @@
     Автор: Круглов Георгий Николаевич
 
     Лицензия: авторские права сохранены, используется в соответствии с доктриной о добросовестном использовании
+
+* IBM 350 RAMAC
+
+    Файл: [admwindows/images/admwindows_ibm_350_disk.jpg](./admwindows/images/admwindows_ibm_350_disk.jpg)
+
+    Источник: <https://commons.wikimedia.org/wiki/File:IBM_350_RAMAC.jpg>
+
+    Автор: vnunet.com
+
+    Лицензия: CC BY-SA 2.5
