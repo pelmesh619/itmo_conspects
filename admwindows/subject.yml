@@ -57,7 +57,7 @@ notes:
   - number: 4
     week: 8
     date: 2026-10-19
-    title: Active Directory
+    title: Active Directory. Часть 1
     format: postponed
     postponed_to_date: 2026-11-02
     status: not-planned
@@ -65,23 +65,23 @@ notes:
   - number: 4
     week: 10
     date: 2026-11-02
-    title: Active Directory
+    title: Active Directory. Часть 1
     format: live-online
     status: done
 
   - number: 5
     week: 12
     date: 2026-11-16
-    title: \-
+    title: Active Directory. Часть 2
     format: live-online
     status: planned
 
   - number: 6
     week: 14
     date: 2026-11-30
-    title: \-
+    title: Инфраструктура корпоративного хранения
     format: live-online
-    status: planned
+    status: done
 
   - number: 7
     week: 16
