@@ -120,3 +120,17 @@ lectures:
     title: Системное тестирование и архитектура тестирования
     format: live-online
     status: planned
+
+  - number: 13
+    week: 13
+    date: 2026-11-27
+    title: Системное тестирование и архитектура тестирования
+    format: live-online
+    status: planned
+
+  - number: 14
+    week: 14
+    date: 2026-12-04
+    title: Обеспечение надежности автотестов и интеграция с CI/CD
+    format: live-online
+    status: planned
