@@ -56,8 +56,8 @@
 
     * [Заметка №1. Введение](https://pelmesh619.github.io/itmo_conspects/highload/highload_01_intro.html)
     * [Заметка №2. Ограничение нагрузки](https://pelmesh619.github.io/itmo_conspects/highload/highload_02_rate_limit.html)
-    * Заметка №3. Метрики - в разработке
-    * Заметка №4. Повторные вызовы - в разработке
+    * [Заметка №3. Наблюдаемость и метрики](https://pelmesh619.github.io/itmo_conspects/highload/highload_03_observability.html)
+    * [Заметка №4. Повторные вызовы](https://pelmesh619.github.io/itmo_conspects/highload/highload_04_retry.html)
     * Заметка №5. Таймауты и квантили - в разработке
     * Заметка №6. Блокирующее взаимодействие и потоки - в разработке
     * Заметка №7. Пулы потоков - в разработке
