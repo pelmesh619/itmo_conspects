@@ -81,9 +81,12 @@ notes:
   - number: 7
     week: 7
     date: 2026-10-17
-    title: \-
+    title: Kubernetes
     format: live-online
-    status: in-progress
+    status: done
+
+    notes: devopstech/devopstech-nexign_2026_10_17.html
+    source_notes: devopstech/devopstech-nexign_2026_10_17.md
 
   - number: 8
     week: 8
