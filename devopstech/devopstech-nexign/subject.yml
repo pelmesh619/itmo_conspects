@@ -91,9 +91,12 @@ notes:
   - number: 8
     week: 8
     date: 2026-10-20
-    title: \-
+    title: Kubernetes Dashboard и масштабирование
     format: live-online
-    status: in-progress
+    status: done
+
+    notes: devopstech/devopstech-nexign_2026_10_20.html
+    source_notes: devopstech/devopstech-nexign_2026_10_20.md
 
   - number: 9
     week: 9
