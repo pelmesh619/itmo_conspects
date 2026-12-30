@@ -24,7 +24,7 @@
         * [Лекция №5](https://pelmesh619.github.io/itmo_conspects/devopstech/devopstech-nexign/devopstech-nexign_2026_09_29.html)
         * [Лекция №6](https://pelmesh619.github.io/itmo_conspects/devopstech/devopstech-nexign/devopstech-nexign_2026_10_06.html)
         * [Лекция №7](https://pelmesh619.github.io/itmo_conspects/devopstech/devopstech-nexign/devopstech-nexign_2026_10_17.html)
-        * Лекция №8 - в разработке
+        * [Лекция №8](https://pelmesh619.github.io/itmo_conspects/devopstech/devopstech-nexign/devopstech-nexign_2026_10_20.html)
         * Лекция №9 - в разработке
         * Лекция №10 - в разработке
         * Лекция №11 - в разработке
